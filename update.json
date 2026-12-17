@@ -1,7 +1,7 @@
 {
-  "version": "2.12.0",
+  "version": "2.12.1",
   "requires": "6.0",
   "requires_php": "7.4",
-  "download_url": "https://raw.githubusercontent.com/andr3ixx/starboard-reviews-updates/main/releases/2.12.0/starboard-reviews-2.12.0.zip",
-  "sha256": "ad174381b9e1d26690b79d79bb8d908c33e8142aeaea9584f7b802fe9a7ab638"
+  "download_url": "https://raw.githubusercontent.com/andr3ixx/starboard-reviews-updates/main/releases/2.12.1/starboard-reviews-2.12.1.zip",
+  "sha256": "a58b204074fe740759e7cc741485c1559624e8c40ae2128c5cb322e8f6785c8a"
 }
